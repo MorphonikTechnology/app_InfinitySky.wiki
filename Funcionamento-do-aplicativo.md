@@ -22,3 +22,7 @@
 ### Na última tela, contém mais informações sobre a empresa Infinity Sky, além de links para contato direto com a mesma.
 
 ![tela6](https://github.com/user-attachments/assets/af7f47e1-bddd-48ec-bb59-0cee74ed8fc6)
+
+## Mapeamento de navegação
+
+![mapa navegação (1)](https://github.com/user-attachments/assets/30dabf59-ce0b-4213-84e4-5cefaf1a448f)
